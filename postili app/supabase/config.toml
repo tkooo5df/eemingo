@@ -1,0 +1,82 @@
+project_id = "mtcqdmmdmtjcllbuxuhd"
+
+[functions.telegram-connect]
+verify_jwt = false
+
+[functions.publish-telegram]
+verify_jwt = false
+
+[functions.publish-linkedin]
+verify_jwt = false
+
+[functions.publish-twitter]
+verify_jwt = false
+
+[functions.publish-worker]
+verify_jwt = false
+
+[functions.oauth-meta-start]
+verify_jwt = false
+
+[functions.oauth-meta-callback]
+verify_jwt = false
+
+[functions.publish-facebook]
+verify_jwt = false
+
+[functions.publish-instagram]
+verify_jwt = false
+
+[functions.oauth-linkedin-start]
+verify_jwt = false
+
+[functions.oauth-linkedin-callback]
+verify_jwt = false
+
+[functions.oauth-tiktok-start]
+verify_jwt = false
+
+[functions.oauth-tiktok-callback]
+verify_jwt = false
+
+[functions.oauth-twitter-start]
+verify_jwt = false
+
+[functions.oauth-twitter-callback]
+verify_jwt = false
+
+[functions.oauth-snapchat-start]
+verify_jwt = false
+
+[functions.oauth-snapchat-callback]
+verify_jwt = false
+
+[functions.publish-snapchat]
+verify_jwt = false
+
+[functions.oauth-youtube-start]
+verify_jwt = false
+
+[functions.oauth-youtube-callback]
+verify_jwt = false
+
+[functions.publish-youtube]
+verify_jwt = false
+
+[functions.oauth-threads-start]
+verify_jwt = false
+
+[functions.oauth-threads-callback]
+verify_jwt = false
+
+[functions.publish-threads]
+verify_jwt = false
+
+[functions.proxy-gdrive]
+verify_jwt = false
+
+[functions.cleanup-media]
+verify_jwt = false
+
+[functions.prepare-scheduled-media]
+verify_jwt = false
